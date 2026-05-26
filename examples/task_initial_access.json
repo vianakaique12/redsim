@@ -1,0 +1,8 @@
+{
+  "type": "initial-access-sim",
+  "payload": {
+    "target_user": "admin@example.com",
+    "method": "credential-stuffing",
+    "source_ip": "192.0.2.10"
+  }
+}

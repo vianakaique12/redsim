@@ -1,0 +1,9 @@
+{
+  "type": "lateral-movement-sim",
+  "payload": {
+    "source_host": "workstation-01",
+    "target_host": "fileserver-02",
+    "protocol": "smb",
+    "technique": "pass-the-hash"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "phishing-sim",
+  "payload": {
+    "target": "user@example.com",
+    "lure": "invoice-q1-2026.pdf",
+    "delivery": "email"
+  }
+}
